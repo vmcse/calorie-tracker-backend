@@ -1,0 +1,18 @@
+django
+django-ninja
+django-ninja-extra==0.22.4
+rav
+django-ninja-jwt[crypto]
+pydantic[email]
+django-cors-headers
+ultralytics
+djangorestframework
+django_extensions
+# Production dependencies
+gunicorn
+whitenoise
+psycopg2-binary
+python-decouple
+dj-database-url
+pandas
+openpyxl
